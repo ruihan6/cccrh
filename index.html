@@ -1,22 +1,76 @@
 
-  <!DOCTYPE html>
-  <html lang="en">
-    <head>
-      
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Access Control Table Design</title>
-      <meta name="description" content="Easily manage user access with a table-based interface, allowing administrators to set permissions for each module through simple checkboxes." />
-      <meta name="robots" content="noindex, nofollow" />
-      <style>html, body { height: 100%; margin: 0; } #root { height: 100%; }</style>
-      
-    </head>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Love You</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
 
-    <body>
-      
-      <div id="root"></div>
-      <script type="module" src="/src/main.tsx"></script>
-      
-    </body>
-  </html>
-  
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, #1f1028 0%, #3b0d2e 100%);
+        font-family: "Trebuchet MS", "Comic Sans MS", "Chalkboard SE", "Arial Rounded MT Bold", sans-serif;
+        color: #fff5f8;
+      }
+
+      .card {
+        text-align: center;
+        padding: 2rem 2.5rem;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(16px);
+        box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+      }
+
+      .heart {
+        width: 140px;
+        height: 120px;
+        margin: 0 auto 1.2rem;
+        position: relative;
+        animation: pulse 1.4s ease-in-out infinite;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 120px;
+        line-height: 1;
+        color: #ff4f7b;
+        text-shadow: 0 6px 16px rgba(255, 79, 123, 0.28);
+      }
+
+      .message {
+        font-size: clamp(1.5rem, 2.4vw, 2.4rem);
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        margin: 0;
+        text-shadow: 0 4px 18px rgba(255, 79, 123, 0.35);
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.08);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <div class="heart" aria-hidden="true">❤</div>
+      <p class="message">mua 宝宝</p>
+    </main>
+  </body>
+</html>
